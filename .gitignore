@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/demo.tsv
+!/ScanLab.ico
+!/Catalog.cs
+!/Program.cs
+!/Desk.cs
+!/Bars.cs
+!/build.ps1
+!/Lookup.png
+!/Editor.png
+
